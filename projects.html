@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Marat Martypasha</title>
+  <meta name="description" content="Projects by Marat Martypasha in data analytics, business analysis, IT audit, web development and UI/UX.">
+  <meta name="author" content="Marat Martypasha">
+  <meta name="theme-color" content="#EDF2F7">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Marat Martypasha">
+  <meta property="og:description" content="Data analytics, business analysis, IT audit, web development and UI/UX projects.">
+  <meta property="og:url" content="https://maratmartypasha.github.io/projects.html">
+  <meta property="og:image" content="https://maratmartypasha.github.io/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Onest:wght@400;500;600&family=Young+Serif&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap">
+      <nav class="nav-in" aria-label="Main">
+        <a class="logo" href="index.html" aria-label="Marat Martypasha, home">Martypasha</a>
+        <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+        <ul class="menu" id="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a class="cta" href="contact.html">Contact me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-top">
+      <div class="wrap">
+        <h1>Projects</h1>
+        <p class="lead">Data analysis, process modeling, IT audit and the apps I've built along the way. Filter by the kind of work.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 1rem">
+      <div class="wrap">
+        <!-- Filters. A card shows up under every category listed in its data-cat attribute.
+             The numbers are counted automatically by js/main.js. -->
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true">All <span class="count"></span></button>
+          <button type="button" data-filter="data" aria-pressed="false">Data and analytics <span class="count"></span></button>
+          <button type="button" data-filter="ba" aria-pressed="false">Business analysis <span class="count"></span></button>
+          <button type="button" data-filter="gov" aria-pressed="false">IT audit and governance <span class="count"></span></button>
+          <button type="button" data-filter="web" aria-pressed="false">Web and AI <span class="count"></span></button>
+          <button type="button" data-filter="ux" aria-pressed="false">UI/UX <span class="count"></span></button>
+        </div>
+
+        <div class="grid projects-grid">
+
+          <article class="card" data-cat="web ux">
+            <div class="card-top t-sand">
+              <h3>BackTrack</h3>
+              <p class="card-meta">Web and mobile app, Feb 2025 – present</p>
+            </div>
+            <div class="card-body">
+              <p class="desc">A retro music streaming platform for songs from the 1980s to the early 2000s, built in a two-person team as a PHP web app and a Flutter mobile app. I built search by title, artist, year and lyric snippets, playlists, favorites and the admin panel, and designed the radio-inspired interface in Figma.</p>
+              <ul class="tags"><li>PHP</li><li>MySQL</li><li>Flutter</li><li>Firebase</li><li>Figma</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/maratmartypasha/backtrack-web" target="_blank" rel="noopener">View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="web ba">
+            <div class="card-top t-grey">
+              <h3>StoryCanvas</h3>
+              <p class="card-meta">AI documentation generator, Aug – Dec 2025</p>
+            </div>
+            <div class="card-body">
+              <p class="result">76.3% less documentation time across 15 projects</p>
+              <p class="desc">A web app that turns a plain-language project description into user stories, HTML mockups, wireframes and Gherkin test scenarios with an LLM and retrieval-augmented generation. In a team of six, I built the project input page, the project API, the database models and the real-time features, and co-wrote the SRS and the draft paper.</p>
+              <ul class="tags"><li>React</li><li>Django</li><li>RAG</li><li>LLM</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/maratmartypasha/story-canvas-ai-documentation-generator" target="_blank" rel="noopener">View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="data">
+            <div class="card-top">
+              <h3>Recode 2030</h3>
+              <p class="card-meta">Data science competition, 2025</p>
+            </div>
+            <div class="card-body">
+              <p class="result">3rd place, Data Science, FIT Competition 2025</p>
+              <p class="desc">Our team forecast renewable electricity capacity per capita for 2030 with XGBoost, predicted access to electricity and clean cooking fuels with Random Forest, and grouped 176 countries into leader, emerging and lagging clusters with PCA and K-Means to track progress on SDG 7.</p>
+              <ul class="tags"><li>Python</li><li>XGBoost</li><li>scikit-learn</li><li>Plotly</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/maratmartypasha/renewable-energy-2030-forecasting-sdg7" target="_blank" rel="noopener">View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="data">
+            <div class="card-top">
+              <h3>Causal Churn Analysis</h3>
+              <p class="card-meta">Business data analysis, 2026</p>
+            </div>
+            <div class="card-body">
+              <p class="result">Preventing complaints cuts churn by about 5 points</p>
+              <p class="desc">In a team of four, we extended the Causal-Nest framework with domain knowledge to find what drives telecom customer churn, then built a structural causal model in DoWhy to simulate retention strategies. Complaints were the strongest cause, and preventing them lowers churn from 15.7% to about 10.7%.</p>
+              <ul class="tags"><li>Python</li><li>DoWhy</li><li>Causal inference</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/maratmartypasha/business-data-analysis-causal-nest-scm-churn" target="_blank" rel="noopener">View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="web">
+            <div class="card-top t-sand">
+              <h3>RAG WhatsApp Chatbot</h3>
+              <p class="card-meta">AI engineering internship at PT EDI Indonesia, 2026</p>
+            </div>
+            <div class="card-body">
+              <p class="desc">A WhatsApp chatbot that answers questions from a document knowledge base using retrieval-augmented generation, built with n8n, Cohere models and a Qdrant vector database. A weekly pipeline chunks new documents, creates embeddings and refreshes the knowledge base, and the system runs in Docker.</p>
+              <ul class="tags"><li>n8n</li><li>Cohere</li><li>Qdrant</li><li>Docker</li></ul>
+            </div>
+          </article>
+
+          <!-- In progress. When the audit is finished: replace the "In progress" label with a result line,
+               for example <p class="result">...</p>, and update the description to the past tense. -->
+          <article class="card" data-cat="gov">
+            <div class="card-top t-grey">
+              <h3>Juice Shop Security Audit</h3>
+              <p class="card-meta">IT audit, 2026</p>
+            </div>
+            <div class="card-body">
+              <p class="progress">In progress</p>
+              <p class="desc">I'm leading a five-person team through a security audit of OWASP Juice Shop, an intentionally vulnerable e-commerce app, for the Information Systems Audit course. My own fieldwork covers how sessions behave after logout, and I compile the team's list of audit findings.</p>
+              <ul class="tags"><li>IT audit</li><li>Web security</li><li>OWASP</li></ul>
+            </div>
+          </article>
+
+          <article class="card" data-cat="ba gov">
+            <div class="card-top t-grey">
+              <h3>PT Fajar Mas Murni</h3>
+              <p class="card-meta">Business process and enterprise architecture case study, Aug 2024 – Dec 2025</p>
+            </div>
+            <div class="card-body">
+              <p class="desc">A case study of an equipment distributor across three courses. We interviewed the company, modeled its sales and marketing processes in BPMN, proposed improved processes, recommended Dolibarr as an open-source ERP/CRM, and wrote an enterprise architecture document with TOGAF ADM and ArchiMate to improve CRM and SCM.</p>
+              <ul class="tags"><li>BPMN</li><li>TOGAF ADM</li><li>ArchiMate</li><li>Dolibarr</li></ul>
+            </div>
+          </article>
+
+          <article class="card" data-cat="data">
+            <div class="card-top">
+              <h3>Global Sustainable Energy Dashboard</h3>
+              <p class="card-meta">Data visualization, Aug – Dec 2025</p>
+            </div>
+            <div class="card-body">
+              <p class="desc">Three interactive Tableau dashboards on electricity access, renewable energy and CO₂ emissions, built in a team of three from Kaggle's Global Data on Sustainable Energy with data prepared in Excel. They compare countries' energy use against GDP per capita to show gaps in the clean energy transition (SDG 7).</p>
+              <ul class="tags"><li>Tableau</li><li>Microsoft Excel</li></ul>
+              <!-- TODO: if the dashboards are on Tableau Public, add the link:
+              <div class="card-links"><a href="https://public.tableau.com/..." target="_blank" rel="noopener">View dashboards</a></div> -->
+            </div>
+          </article>
+
+          <article class="card" data-cat="web">
+            <div class="card-top t-sand">
+              <h3>MaratMart</h3>
+              <p class="card-meta">Marketplace web app, 2026</p>
+            </div>
+            <div class="card-body">
+              <p class="result">Built for my BNSP Junior Web Programmer certification</p>
+              <p class="desc">A two-sided marketplace where buyers browse products, check out with a payment proof and track orders, and sellers manage products and orders. Built with Next.js and Supabase, with row level security on every table.</p>
+              <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Tailwind CSS</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/maratmartypasha/marketplace-nextjs-supabase" target="_blank" rel="noopener">View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-cat="ux ba">
+            <div class="card-top t-grey">
+              <h3>AgriConnect</h3>
+              <p class="card-meta">Product design, Aug – Dec 2025</p>
+            </div>
+            <div class="card-body">
+              <p class="desc">As project manager of a team of six, I led the design of a marketplace that connects local farmers directly with buyers: a mobile app for buyers and a web platform for farmers. We worked through 10 Design Thinking and co-design stages, from user interviews and a focus group to MoSCoW prioritization, and tested high-fidelity Figma prototypes for usability.</p>
+              <ul class="tags"><li>Figma</li><li>Design Thinking</li><li>Usability testing</li></ul>
+            </div>
+          </article>
+
+          <article class="card" data-cat="ux">
+            <div class="card-top t-grey">
+              <h3>Puskesmas Girimulyo Website Redesign</h3>
+              <p class="card-meta">UI/UX evaluation, Aug – Dec 2025</p>
+            </div>
+            <div class="card-body">
+              <p class="desc">Evaluated a public health center's website in a team of six using Nielsen's heuristics and a 0–4 severity scale, then redesigned the interface in Figma to fix the usability issues we found.</p>
+              <ul class="tags"><li>Heuristic evaluation</li><li>Figma</li></ul>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="filter-empty" hidden>No projects in this category yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">Martypasha</a>
+        <small>&copy; <span data-year>2026</span> Marat Martypasha</small>
+      </div>
+      <nav aria-label="Footer">
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://github.com/maratmartypasha" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/maratmartypasha" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:maratmartypasha@gmail.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
